@@ -287,12 +287,13 @@
                   },
                   {
                     "name": "texto",
-                    "label": "Texto original",
-                    "widget": "text"
+                    "label": "Comentario original (vacío si solo tiene estrellas)",
+                    "widget": "text",
+                    "required": false
                   },
                   {
                     "name": "url",
-                    "label": "Enlace a la reseña original en Google",
+                    "label": "Enlace de origen en Google",
                     "widget": "string"
                   },
                   {
