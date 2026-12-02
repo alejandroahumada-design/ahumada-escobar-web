@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+/404.html
+  X-Robots-Tag: noindex, follow
+
+/assets/*.mjs
+  Content-Type: text/javascript; charset=utf-8
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
