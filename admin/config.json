@@ -1,0 +1,327 @@
+{
+  "enabled": false,
+  "cms": {
+    "load_config_file": false,
+    "locale": "es",
+    "publish_mode": "editorial_workflow",
+    "backend": {
+      "name": "github",
+      "repo": "",
+      "branch": "main",
+      "base_url": "",
+      "site_domain": "https://ahumada-escobar-abogados.smartinez-heredia12.workers.dev",
+      "auth_endpoint": "/api/auth"
+    },
+    "media_folder": "public/uploads",
+    "public_folder": "/uploads",
+    "logo_url": "/assets/logo-dorado-alta.webp",
+    "slug": {
+      "encoding": "ascii",
+      "clean_accents": true
+    },
+    "collections": [
+      {
+        "name": "publicaciones",
+        "label": "Artículos e investigaciones",
+        "folder": "contenido/publicaciones",
+        "create": true,
+        "extension": "json",
+        "format": "json",
+        "slug": "{{fields.slug}}",
+        "identifier_field": "title",
+        "summary": "{{title}} · {{kind}}",
+        "preview_path": "publicacion-{{fields.slug}}",
+        "fields": [
+          {
+            "name": "title",
+            "label": "Título",
+            "widget": "string"
+          },
+          {
+            "name": "slug",
+            "label": "Dirección breve",
+            "widget": "string",
+            "pattern": [
+              "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "Solo letras minúsculas, números y guiones."
+            ]
+          },
+          {
+            "name": "kind",
+            "label": "Tipo de publicación",
+            "widget": "select",
+            "options": [
+              "Artículo",
+              "Investigación",
+              "Actualidad jurídica"
+            ]
+          },
+          {
+            "name": "author",
+            "label": "Autor",
+            "widget": "select",
+            "options": [
+              {
+                "label": "Paola Andrea Ahumada Escobar",
+                "value": "paola-ahumada"
+              },
+              {
+                "label": "Diego Alejandro Ahumada Escobar",
+                "value": "diego-ahumada"
+              },
+              {
+                "label": "Daniela Alejandra García Chávez",
+                "value": "daniela-garcia"
+              },
+              {
+                "label": "Ahumada Escobar Abogados y Asesores S.A.S.",
+                "value": "firma"
+              }
+            ]
+          },
+          {
+            "name": "reviewer",
+            "label": "Revisor",
+            "widget": "select",
+            "options": [
+              {
+                "label": "Paola Andrea Ahumada Escobar",
+                "value": "paola-ahumada"
+              },
+              {
+                "label": "Diego Alejandro Ahumada Escobar",
+                "value": "diego-ahumada"
+              },
+              {
+                "label": "Daniela Alejandra García Chávez",
+                "value": "daniela-garcia"
+              },
+              {
+                "label": "Ahumada Escobar Abogados y Asesores S.A.S.",
+                "value": "firma"
+              }
+            ],
+            "required": false
+          },
+          {
+            "name": "date",
+            "label": "Fecha de publicación",
+            "widget": "datetime",
+            "format": "YYYY-MM-DD",
+            "date_format": "DD/MM/YYYY",
+            "time_format": false
+          },
+          {
+            "name": "updated",
+            "label": "Fecha de revisión",
+            "widget": "datetime",
+            "format": "YYYY-MM-DD",
+            "date_format": "DD/MM/YYYY",
+            "time_format": false,
+            "required": false
+          },
+          {
+            "name": "summary",
+            "label": "Resumen",
+            "widget": "text"
+          },
+          {
+            "name": "related_services",
+            "label": "Áreas de práctica relacionadas",
+            "widget": "select",
+            "multiple": true,
+            "required": false,
+            "options": [
+              {
+                "label": "Derecho laboral y seguridad social",
+                "value": "derecho-laboral-y-seguridad-social"
+              },
+              {
+                "label": "Derecho laboral colectivo y relaciones sindicales",
+                "value": "derecho-laboral-colectivo-y-relaciones-sindicales"
+              },
+              {
+                "label": "Derecho comercial y empresarial",
+                "value": "derecho-comercial-y-empresarial"
+              },
+              {
+                "label": "Derecho civil y contractual",
+                "value": "derecho-civil-y-contractual"
+              },
+              {
+                "label": "Asesoría jurídica integral y empresarial",
+                "value": "asesoria-juridica-integral-y-empresarial"
+              },
+              {
+                "label": "Representación y gestión jurídica",
+                "value": "representacion-y-gestion-juridica"
+              }
+            ]
+          },
+          {
+            "name": "sections",
+            "label": "Contenido",
+            "widget": "list",
+            "min": 1,
+            "fields": [
+              {
+                "name": "heading",
+                "label": "Subtítulo",
+                "widget": "string",
+                "required": false
+              },
+              {
+                "name": "text",
+                "label": "Texto",
+                "widget": "text"
+              }
+            ],
+            "summary": "{{fields.heading}}"
+          },
+          {
+            "name": "references",
+            "label": "Fuentes y referencias",
+            "widget": "list",
+            "required": false,
+            "fields": [
+              {
+                "name": "title",
+                "label": "Nombre de la fuente",
+                "widget": "string"
+              },
+              {
+                "name": "url",
+                "label": "Enlace HTTPS",
+                "widget": "string"
+              }
+            ]
+          },
+          {
+            "name": "pdf",
+            "label": "Documento PDF",
+            "widget": "file",
+            "required": false,
+            "media_library": {
+              "config": {
+                "multiple": false
+              }
+            }
+          },
+          {
+            "name": "preview",
+            "label": "Muestra editorial pendiente de revisión",
+            "widget": "boolean",
+            "default": false
+          },
+          {
+            "name": "published",
+            "label": "Visible en la web al publicar",
+            "widget": "boolean",
+            "default": false
+          }
+        ]
+      },
+      {
+        "name": "opiniones",
+        "label": "Opiniones de clientes",
+        "files": [
+          {
+            "name": "resenas",
+            "label": "Reseñas de Google",
+            "file": "contenido/resenas.json",
+            "fields": [
+              {
+                "name": "perfil_google",
+                "label": "Enlace al Perfil de Empresa en Google",
+                "widget": "string",
+                "required": false
+              },
+              {
+                "name": "escribir_resena",
+                "label": "Enlace de Google para dejar una reseña",
+                "widget": "string",
+                "required": false
+              },
+              {
+                "name": "resumen_google",
+                "label": "Valoración consultada en Google",
+                "widget": "object",
+                "required": false,
+                "fields": [
+                  {
+                    "name": "calificacion",
+                    "label": "Calificación real",
+                    "widget": "number",
+                    "value_type": "float",
+                    "min": 0,
+                    "max": 5,
+                    "step": 0.1
+                  },
+                  {
+                    "name": "total",
+                    "label": "Número real de opiniones",
+                    "widget": "number",
+                    "value_type": "int",
+                    "min": 1
+                  },
+                  {
+                    "name": "consultado",
+                    "label": "Fecha de consulta",
+                    "widget": "datetime",
+                    "format": "YYYY-MM-DD",
+                    "date_format": "DD/MM/YYYY",
+                    "time_format": false
+                  }
+                ]
+              },
+              {
+                "name": "comentarios",
+                "label": "Reseñas autorizadas",
+                "widget": "list",
+                "required": false,
+                "fields": [
+                  {
+                    "name": "autor",
+                    "label": "Nombre del autor",
+                    "widget": "string"
+                  },
+                  {
+                    "name": "texto",
+                    "label": "Texto original",
+                    "widget": "text"
+                  },
+                  {
+                    "name": "url",
+                    "label": "Enlace a la reseña original en Google",
+                    "widget": "string"
+                  },
+                  {
+                    "name": "calificacion",
+                    "label": "Calificación original",
+                    "widget": "number",
+                    "value_type": "int",
+                    "min": 1,
+                    "max": 5,
+                    "required": false
+                  },
+                  {
+                    "name": "autorizado",
+                    "label": "Contenido cotejado y autorizado para publicación",
+                    "widget": "boolean",
+                    "default": false
+                  },
+                  {
+                    "name": "publicar",
+                    "label": "Mostrar en la web",
+                    "widget": "boolean",
+                    "default": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

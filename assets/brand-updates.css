@@ -1,0 +1,243 @@
+/* Client review of 18 November 2026: legibility, official identity and national portfolio. */
+:root { --header-height: 148px; }
+body { font-size: 18px; line-height: 1.8; }
+.header-inner { gap: 26px; }
+.brand { padding: 0; margin-right: 0; flex: none; }
+.brand img { width: 205px; }
+.header-motto { flex: 1; min-width: 205px; max-width: 290px; margin: 0 auto; text-align: center; color: #ead4ab; }
+.motto-line { display: block; font: italic 400 clamp(20px,1.6vw,23px)/1.3 var(--serif); letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.footer-grid > div:first-child > p { font-style: italic; }
+.header-inner nav, .header-whatsapp { flex: none; }
+.header-inner nav { gap: 26px; }
+.header-inner nav a { font-size: 15px; }
+.header-whatsapp { font-size: 14px; padding: 12px 18px; }
+.button { font-size: 15px; min-height: 52px; }
+.text-link { font-size: 15px; min-height: 44px; }
+.eyebrow { font-size: 11px; color: #806237; }
+h2 { font-size: 39px; }
+h3 { font-size: 28px; }
+.hero-copy h1 { font-size: clamp(42px,3.6vw,53px); line-height: 1.12; }
+.hero-copy > p:not(.eyebrow) { font-size: 18px; line-height: 1.8; }
+.hero-actions .text-link { font-size: 15px; }
+.hero-photo > img { aspect-ratio: 4/3; }
+.hero-photo figcaption { font-size: 12px; }
+.location-bar span { font-size: 11px; }
+.location-bar p { font-size: 15px; }
+.introduction p:not(.eyebrow) { font-size: 18px; line-height: 1.85; }
+.introduction .lead { font-size: 23px !important; }
+.national-position { color: var(--ink) !important; }
+.service-columns { row-gap: 42px; }
+.service-columns h3 { font-size: 29px; min-height: 102px; line-height: 1.22; }
+.service-columns .eyebrow { font-size: 10px; min-height: 38px; }
+.service-columns p:not(.eyebrow) { font-size: 17px; line-height: 1.85; }
+.service-columns .text-link { font-size: 15px; }
+.person-copy h2, .person-copy h3 { font-size: 27px; line-height: 1.18; letter-spacing: -.3px; margin-bottom: 10px; }
+.person-role { font-size: 14px; line-height: 1.75; color: #796036; }
+.person-excerpt { font-size: 17px; line-height: 1.85; }
+.person-copy .text-link { font-size: 15px; }
+.breadcrumb { font-size: 13px; }
+.masthead-copy { font-size: 19px; line-height: 1.8; }
+.firm-layout p:not(.eyebrow), .working-points p, .group-layout p:not(.eyebrow), .diagnosis-explainer p:not(.eyebrow) { font-size: 18px; line-height: 1.85; }
+.firm-photo figcaption { font-size: 13px; }
+.working-points h3 { font-size: 28px; }
+.institutional-section { background: var(--paper); }
+.institutional-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+.institutional-grid h2 { margin-bottom: 25px; }
+.institutional-grid p:not(.eyebrow) { font-size: 18px; line-height: 1.9; color: var(--text); }
+.institutional-grid article { border-top: 1px solid #b89e6c; padding-top: 27px; }
+.client-section h2 { font-size: 34px; }
+.client-intro { font-size: 17px; }
+.client-preview .text-link { font-size: 14px; }
+.client-grid span { font-size: 12px; line-height: 1.65; }
+.client-pause { font-size: 13px; }
+.service-detail-layout .lead { font-size: 19px; }
+.service-sidebar > a { font-size: 15px; }
+.service-sidebar .sidebar-contact { font-size: 14px; }
+.service-inclusions { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; }
+.service-inclusions li { position: relative; padding: 18px 0 18px 25px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.85; color: var(--text); }
+.service-inclusions li::before { content: ''; position: absolute; left: 1px; top: 31px; width: 5px; height: 5px; background: #9b7a40; border-radius: 50%; }
+.service-questions ul, .service-questions p { font-size: 17px; line-height: 1.85; }
+.service-questions h2 { font-size: 29px; }
+.scope-note { font-size: 14px; }
+.professional-copy h1 { font-size: 46px; }
+.professional-role { font-size: 17px; }
+.professional-biography p { font-size: 18px; line-height: 1.95; }
+.back-link { font-size: 14px; min-height: 44px; }
+.contact-information > p:not(.eyebrow), .contact-information dd { font-size: 18px; }
+.contact-information dt { font-size: 12px; }
+.contact-information .contact-note { font-size: 14px !important; }
+.contact-form-panel > p { font-size: 17px; }
+form label { font-size: 15px; }
+form input:not([type=checkbox]), form select, form textarea { font-size: 17px; min-height: 52px; }
+form .consent { font-size: 13px; }
+#form-status, #copy-status { font-size: 15px; }
+.whatsapp-review > p, .message-preview { font-size: 16px; }
+.contact-band h2 { font-size: 30px; }
+.footer-logo { width: 205px; }
+.footer-grid a:not(:has(img)), .footer-grid p { font-size: 15px; line-height: 1.8; }
+.footer-grid h2 { font-size: 12px; }
+.footer-bottom { font-size: 12px; }
+
+/* One stationary mark, painted above section backgrounds and below their content.
+   Content wrappers form the upper layer, so photos and text always cover the mark. */
+body { isolation: isolate; }
+main > section, .site-footer { position: relative; isolation: auto; }
+main > section > *, .site-footer > * { position: relative; z-index: 1; }
+.site-watermark {
+  position: fixed; inset: var(--header-height) 0 0; z-index: 0; pointer-events: none;
+  background: url('/assets/logo-dorado-alta.webp') no-repeat center / min(560px,65vw);
+  opacity: .065;
+}
+
+/* Social controls use vector marks rather than emoji characters. */
+.social-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.social-links a { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 7px 0; font: 500 15px/1.6 var(--sans); color: var(--navy); }
+.social-links svg { width: 23px; height: 23px; flex: none; }
+.footer-grid .social-links { margin-top: 13px; gap: 20px; }
+.footer-grid .social-links a { display: inline-flex; min-height: 44px; font-size: 14px; color: #ead4ab; }
+.contact-social { margin-top: 22px; gap: 23px; }
+.menu-social { display: none; }
+.floating-social { position: fixed; right: 14px; bottom: 24px; z-index: 25; display: grid; gap: 10px; }
+.floating-social a { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; color: var(--navy); background: #faf8f2; border: 1px solid #d4c5a8; box-shadow: 0 3px 14px #12274e0c; }
+.floating-social a.whatsapp { background: var(--gold); border-color: var(--gold); }
+.floating-social svg { width: 25px; height: 25px; }
+.floating-social a:hover { background: #ead8b4; }
+.location-section { background: var(--paper); border-top: 1px solid var(--line); }
+.location-layout { display: grid; grid-template-columns: .8fr 1.25fr; gap: 55px; align-items: center; }
+.office-location h3 { font-size: 29px; margin-bottom: 22px; }
+.office-location p { font-size: 18px; line-height: 1.85; color: var(--text); }
+.office-location .button { margin-top: 27px; }
+.office-map { width: 100%; min-width: 0; border: 1px solid #d7d4ca; background: #e8e5de; }
+.office-map iframe { display: block; width: 100%; height: 440px; border: 0; }
+
+@media (min-width: 681px) {
+  .people-grid { align-items: stretch; }
+  .person-card { display: flex; flex-direction: column; }
+  .person-card .photo-cycle { flex: none; }
+  .person-copy { display: flex; flex-direction: column; flex: 1; }
+  .person-copy h2, .person-copy h3 { min-height: 2.5em; }
+  .person-role { min-height: 3.5em; }
+  .person-copy .text-link { align-self: flex-start; margin-top: auto; }
+}
+
+@media (min-width: 901px) {
+  .service-sidebar { max-height: calc(100vh - var(--header-height) - 50px); max-height: calc(100svh - var(--header-height) - 50px); overflow-y: auto; scrollbar-width: thin; }
+}
+@media (min-width: 681px) and (max-width: 1280px) {
+  :root { --header-height: 128px; }
+  .header-inner { height: var(--header-height); width: 92%; gap: 23px; }
+  .brand img { width: 176px; }
+  .header-motto { min-width: 180px; }
+  .motto-line { font-size: 20px; letter-spacing: 0; }
+  #main-navigation { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; padding: 20px 5%; background: var(--navy); border-top: 1px solid #ffffff26; box-shadow: 0 15px 20px #12274e22; flex-direction: column; gap: 0; align-items: stretch; max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
+  #main-navigation.open { display: flex; }
+  #main-navigation > a { font-size: 18px; min-height: 50px; padding: 12px 0; border-bottom: 1px solid #ffffff20; }
+  .menu-toggle { display: flex; justify-content: center; flex-direction: column; gap: 5px; width: 44px; height: 44px; padding: 8px; border: 0; background: none; }
+  .menu-toggle > span:not(.menu-label) { display: block; width: 25px; height: 1px; background: #e2c590; }
+  .menu-toggle .menu-label { display: none; }
+  .header-whatsapp { font-size: 14px; }
+}
+@media (max-width: 1280px) {
+  .floating-social { display: none; }
+  #main-navigation .menu-social { display: flex; gap: 25px; padding-top: 17px; }
+  #main-navigation .social-links a { font: 500 15px/1.5 var(--sans); min-height: 44px; border: 0; padding: 6px 0; color: #ead4ab; }
+}
+@media (min-width: 681px) and (max-width: 900px) {
+  .hero-copy h1 { font-size: 36px; }
+  .hero-copy > p:not(.eyebrow) { font-size: 17px; }
+  .service-columns { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .service-columns h3 { min-height: 102px; }
+  .institutional-grid { gap: 37px; }
+  .location-layout { grid-template-columns: 1fr; gap: 31px; }
+}
+@media (max-width: 680px) {
+  :root { --mobile-bar: 190px; --header-height: calc(var(--mobile-bar) + env(safe-area-inset-top,0px)); }
+  body { font-size: 18px; }
+  .header-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-rows: 126px 1fr; gap: 0 18px; padding-bottom: 10px; }
+  .brand { grid-column: 1; grid-row: 1; margin: 0; }
+  .brand img { width: 178px; }
+  .menu-toggle { grid-column: 2; grid-row: 1; }
+  .header-motto { grid-column: 1 / -1; grid-row: 2; min-width: 0; max-width: none; margin: 0; align-self: center; }
+  .motto-line { font-size: 20px; line-height: 1.3; letter-spacing: 0; }
+  .menu-toggle .menu-label { font-size: 13px; }
+  .hero-copy h1 { font-size: clamp(34px,9.1vw,41px); line-height: 1.14; letter-spacing: -.6px; }
+  .hero-copy .eyebrow { font-size: 10px; letter-spacing: 1.05px; }
+  .hero-copy > p:not(.eyebrow) { font-size: 18px; line-height: 1.8; }
+  .hero-photo > img { aspect-ratio: 4/3; }
+  .hero-actions .text-link { font-size: 16px; }
+  .location-bar span { font-size: 10px; letter-spacing: .7px; }
+  .location-bar p { font-size: 14px; }
+  h2 { font-size: 34px; line-height: 1.2; }
+  .eyebrow { font-size: 11px; }
+  .introduction .lead { font-size: 22px !important; }
+  .introduction p:not(.eyebrow) { font-size: 18px; }
+  .section-heading > .text-link, .text-link { font-size: 16px; }
+  .service-columns { display: flex; }
+  .service-columns h3 { min-height: 0; font-size: 31px; }
+  .service-columns .eyebrow { min-height: 0; font-size: 10px; }
+  .service-columns p:not(.eyebrow) { font-size: 18px; }
+  .service-columns .text-link { font-size: 16px; }
+  .person-copy h2, .person-copy h3 { font-size: clamp(29px,8.2vw,35px); }
+  .person-role { font-size: 15px; line-height: 1.75; }
+  .person-excerpt { font-size: 18px; }
+  .person-copy .text-link { font-size: 16px; }
+  .breadcrumb { font-size: 12px; }
+  .page-masthead h1 { font-size: clamp(33px,9.2vw,41px); }
+  .masthead-copy { font-size: 18px; }
+  .firm-layout h2, .working-grid h2, .group-layout h2, .diagnosis-explainer h2 { font-size: 34px; }
+  .institutional-grid { grid-template-columns: 1fr; gap: 38px; }
+  .institutional-grid h2 { margin-bottom: 22px; }
+  .client-section h2 { font-size: 32px; }
+  .client-intro { font-size: 18px; }
+  .client-preview .text-link { font-size: 15px; }
+  .client-grid > .client-logo { padding-inline: 10px; }
+  .client-grid span { font-size: 12px; }
+  .client-pause { font-size: 14px; }
+  .service-detail-layout > div > h2 { font-size: 32px; }
+  .service-detail-layout .lead { font-size: 18px; }
+  .service-inclusions li { font-size: 18px; line-height: 1.85; padding-left: 21px; }
+  .service-questions ul, .service-questions p { font-size: 17px; }
+  .service-questions .button { font-size: 15px; }
+  .service-sidebar { max-height: none; overflow: visible; }
+  .service-sidebar > a { font-size: 17px; }
+  .scope-note { font-size: 14px; }
+  .professional-copy h1 { font-size: clamp(33px,9vw,39px); }
+  .professional-role { font-size: 17px; }
+  .professional-biography p { font-size: 18px; }
+  .contact-information dd, .contact-information > p:not(.eyebrow) { font-size: 18px; }
+  .contact-information dt { font-size: 12px; }
+  .contact-information .contact-note { font-size: 15px !important; }
+  .contact-form-panel h2 { font-size: 31px; }
+  .contact-form-panel > p { font-size: 17px; }
+  form label { font-size: 16px; }
+  form input:not([type=checkbox]), form select, form textarea { font-size: 17px; }
+  form .consent { font-size: 14px !important; }
+  form .button { font-size: 16px; }
+  .message-preview, .whatsapp-review > p, #copy-status, #form-status { font-size: 16px; }
+  .whatsapp-review-actions .button { font-size: 16px; }
+  .contact-band h2 { font-size: 31px; }
+  .contact-band .button { font-size: 16px; }
+  .footer-grid > div:first-child { display: block; }
+  .footer-logo { width: 178px; margin-bottom: 20px; }
+  .footer-grid > div:first-child p { font-size: 16px; }
+  .footer-grid a:not(:has(img)), .footer-grid p { font-size: 16px; }
+  .footer-bottom { font-size: 12px; }
+  .mobile-contact-bar a { font-size: 15px; }
+  .site-watermark { bottom: calc(var(--mobile-rail) + env(safe-area-inset-bottom,0px)); background-size: 78vw; }
+  .location-layout { grid-template-columns: 1fr; gap: 31px; }
+  .office-location h3 { font-size: 31px; }
+  .office-location p { font-size: 18px; }
+  .office-location .button { width: 100%; font-size: 16px; }
+  .office-map iframe { height: 345px; }
+}
+@media (max-width: 360px) {
+  :root { --mobile-bar: 177px; }
+  .brand img { width: 158px; }
+  .header-inner { grid-template-rows: 113px 1fr; column-gap: 14px; }
+  .menu-toggle { width: 84px; }
+  .hero-copy h1 { font-size: 33px; }
+  .hero-copy .eyebrow { font-size: 9px; letter-spacing: .8px; }
+  .person-role { font-size: 15px; }
+  .mobile-contact-bar { padding-left: 16px; padding-right: 16px; }
+  .mobile-contact-bar a { padding-inline: 10px; font-size: 14px; gap: 7px; }
+}
