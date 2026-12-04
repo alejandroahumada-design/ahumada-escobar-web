@@ -9,7 +9,7 @@
       "repo": "",
       "branch": "main",
       "base_url": "",
-      "site_domain": "https://ahumada-escobar-abogados.smartinez-heredia12.workers.dev",
+      "site_domain": "https://aeabogadosa.com",
       "auth_endpoint": "/api/auth"
     },
     "media_folder": "public/uploads",
