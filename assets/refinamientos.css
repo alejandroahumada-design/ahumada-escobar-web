@@ -37,3 +37,29 @@
   .service-card-scope li, .service-overview .service-card-scope li { font-size: 17px; line-height: 1.85; }
   .service-more summary { font-size: 16px; }
 }
+/* Audit of 4 December: privacy controls and one primary consultation goal. */
+.legal-links{display:flex;gap:20px;flex-wrap:wrap}
+.breadcrumb,.location-bar span,.hero-photo figcaption,.firm-photo figcaption,.scope-note{color:#536071}
+.office-gallery .office-caption{color:#536071}
+.legal-links a,.legal-copy a,.consent a{ text-decoration:underline;text-underline-offset:3px }
+.legal-copy{max-width:900px}
+.legal-copy h2{margin:32px 0 16px;font-size:30px}
+.legal-copy h2:first-child{margin-top:0}
+.legal-copy p{font-size:18px;line-height:1.85;color:var(--text)}
+.office-map{position:relative}
+.map-consent{min-height:400px;padding:36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:18px;background:var(--paper)}
+.map-consent p{color:var(--text);font-size:16px;line-height:1.75}
+.map-consent .eyebrow{margin:0;color:#796036}
+.map-consent .text-link{font-size:14px}
+.map-disconnect{display:block;min-height:44px;padding:10px 20px;border:1px solid var(--navy);background:var(--paper);color:var(--navy);font-size:15px;width:100%;text-align:right}
+.map-consent:has(+iframe){display:none}
+@media(max-width:680px){
+ .mobile-contact-bar{grid-template-columns:1fr}
+ .legal-links{justify-content:center;gap:14px 22px}
+ .legal-copy h2{font-size:28px;overflow-wrap:anywhere}
+ .legal-copy p{font-size:17px}
+ .legal-copy a{overflow-wrap:anywhere}
+ .map-consent{min-height:345px;padding:25px}
+ .map-consent h3{font-size:28px}
+ .map-consent .button{width:100%;font-size:15px}
+}

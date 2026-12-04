@@ -35,7 +35,8 @@ if (form) {
         correo: form.elements.correo.value,
         telefono: form.elements.telefono.value,
         area: form.elements.area.selectedOptions[0].dataset.fullTitle || form.elements.area.selectedOptions[0].textContent,
-        mensaje: form.elements.mensaje.value
+        mensaje: form.elements.mensaje.value,
+        autorizacion: form.elements.autorizacion.checked
       });
       const destination = buildWhatsAppDestination(form.dataset.whatsappUrl, form.dataset.whatsappNumber, preparedMessage);
       preview.textContent = preparedMessage;
@@ -83,5 +84,32 @@ if (form) {
       if (preparedMessage !== message) return;
       copyStatus.textContent = 'No se pudo copiar automáticamente. Seleccione y copie el texto del mensaje; después abra WhatsApp.';
     }
+  });
+}
+
+const mapButton = document.querySelector('[data-load-map]');
+if (mapButton) {
+  mapButton.addEventListener('click', () => {
+    const url = new URL(mapButton.dataset.loadMap);
+    if (url.origin !== 'https://maps.google.com' || url.pathname !== '/maps') return;
+    const frame = document.createElement('iframe');
+    frame.title = 'Mapa de ubicación de Ahumada Escobar en Villavicencio';
+    frame.width = '800';
+    frame.height = '460';
+    frame.referrerPolicy = 'no-referrer';
+    frame.allowFullscreen = true;
+    frame.src = url.href;
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'map-disconnect';
+    close.textContent = 'Cerrar mapa';
+    const placeholder = mapButton.parentElement;
+    const map = placeholder.parentElement;
+    map.replaceChildren(close, frame);
+    close.addEventListener('click', () => {
+      map.replaceChildren(placeholder);
+      mapButton.focus();
+    });
+    close.focus();
   });
 }
