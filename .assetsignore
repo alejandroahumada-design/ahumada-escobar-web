@@ -4,3 +4,5 @@
 /.github/
 /.wrangler/
 /node_modules/
+/AGENTS.md
+/scripts/
