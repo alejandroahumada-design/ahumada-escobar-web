@@ -26,6 +26,8 @@ https://ahumada-escobar-web.alejandroahumada.workers.dev/*
 
 /assets/*.mjs
   Content-Type: text/javascript; charset=utf-8
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
 
 /admin/*
   X-Robots-Tag: noindex, nofollow
