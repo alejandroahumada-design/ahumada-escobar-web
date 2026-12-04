@@ -5,7 +5,7 @@ body { font-size: 18px; line-height: 1.8; }
 .brand { padding: 0; margin-right: 0; flex: none; }
 .brand img { width: 205px; }
 .header-motto { flex: 1; min-width: 205px; max-width: 290px; margin: 0 auto; text-align: center; color: #ead4ab; }
-.motto-line { display: block; font: italic 400 clamp(20px,1.6vw,23px)/1.3 var(--serif); letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.motto-line { display: block; font: italic 400 calc(clamp(20px,1.6vw,23px) - 2pt)/1.3 var(--serif); letter-spacing: 0; text-transform: none; white-space: nowrap; }
 .footer-grid > div:first-child > p { font-style: italic; }
 .header-inner nav, .header-whatsapp { flex: none; }
 .header-inner nav { gap: 26px; }
@@ -128,7 +128,7 @@ main > section > *, .site-footer > * { position: relative; z-index: 1; }
   .header-inner { height: var(--header-height); width: 92%; gap: 23px; }
   .brand img { width: 176px; }
   .header-motto { min-width: 180px; }
-  .motto-line { font-size: 20px; letter-spacing: 0; }
+  .motto-line { font-size: calc(20px - 2pt); letter-spacing: 0; }
   #main-navigation { display: none; position: absolute; top: var(--header-height); left: 0; right: 0; padding: 20px 5%; background: var(--navy); border-top: 1px solid #ffffff26; box-shadow: 0 15px 20px #12274e22; flex-direction: column; gap: 0; align-items: stretch; max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
   #main-navigation.open { display: flex; }
   #main-navigation > a { font-size: 18px; min-height: 50px; padding: 12px 0; border-bottom: 1px solid #ffffff20; }
@@ -158,7 +158,7 @@ main > section > *, .site-footer > * { position: relative; z-index: 1; }
   .brand img { width: 178px; }
   .menu-toggle { grid-column: 2; grid-row: 1; }
   .header-motto { grid-column: 1 / -1; grid-row: 2; min-width: 0; max-width: none; margin: 0; align-self: center; }
-  .motto-line { font-size: 20px; line-height: 1.3; letter-spacing: 0; }
+  .motto-line { font-size: calc(20px - 2pt); line-height: 1.3; letter-spacing: 0; }
   .menu-toggle .menu-label { font-size: 13px; }
   .hero-copy h1 { font-size: clamp(34px,9.1vw,41px); line-height: 1.14; letter-spacing: -.6px; }
   .hero-copy .eyebrow { font-size: 10px; letter-spacing: 1.05px; }
