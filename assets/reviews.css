@@ -51,7 +51,7 @@
 .reviews-live {
   display: block;
   width: 100%;
-  height: 430px;
+  height: 510px;
   border: 0;
 }
 .reviews-archive {
@@ -65,5 +65,8 @@
 }
 .reviews-archive[open] summary { margin-bottom: 16px; }
 @media (max-width: 680px) {
-  .reviews-live { height: 465px; }
+  .reviews-live { height: 545px; }
+}
+@media (max-width: 359px) {
+  .reviews-live { height: 625px; }
 }

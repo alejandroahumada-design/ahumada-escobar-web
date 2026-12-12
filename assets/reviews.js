@@ -28,7 +28,7 @@
       pause.querySelector('path').setAttribute('d', paused ? 'M9 5 19 12 9 19Z' : 'M9 5v14M15 5v14');
     }
     function advanceAutomatically() {
-      if (paused || focused || interacting || document.hidden || section.querySelector('.review-card.is-expanded') || max() < 2) return;
+      if (!track.clientWidth || paused || focused || interacting || document.hidden || section.querySelector('.review-card.is-expanded') || max() < 2) return;
       move(1);
     }
     function goTo(index, wrap = false) {
