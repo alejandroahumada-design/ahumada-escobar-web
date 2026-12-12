@@ -16,6 +16,7 @@
     const leftOf = card => card.offsetLeft - cards[0].offsetLeft;
     const current = () => cards.reduce((best, card, index) => Math.abs(leftOf(card) - track.scrollLeft) < Math.abs(leftOf(cards[best]) - track.scrollLeft) ? index : best, 0);
     function showPosition() {
+      if (!track.clientWidth) return;
       const first = cards.findIndex(card => leftOf(card) + card.offsetWidth > track.scrollLeft + 2);
       let last = first;
       while (last + 1 < cards.length && leftOf(cards[last + 1]) < track.scrollLeft + track.clientWidth - 2) last++;
@@ -78,6 +79,7 @@
         button.closest('.review-card').classList.toggle('is-expanded', expanded);
       });
     });
+    carousel.closest('details')?.addEventListener('toggle', showPosition);
     window.addEventListener('resize', showPosition);
     window.addEventListener('blur', endInteraction);
     controls.hidden = cards.length < 2;
